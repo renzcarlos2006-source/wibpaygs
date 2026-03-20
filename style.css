@@ -1,0 +1,177 @@
+*{
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box  ;
+}
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Times New Roman', Times, serif;
+     background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url('ki.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header{
+    min-height: 100vh;
+   
+}
+ul{
+    display: flex;
+    list-style: none;
+    margin-top: 30px;
+    margin-right: 40px;
+    font-size: 18px;
+    justify-content: flex-end;
+}
+ul li{
+    display: inline-block;
+    padding-bottom: 10px;
+}
+ul li a{
+    display: inline-block;
+    text-decoration: none;
+    color: #ffff;
+    padding: 5px 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+    border: 0;
+    border-radius: 10px;
+}
+ul li a:hover{
+    background-color: #18c6c9;
+    transform: scale(1.1);
+
+}
+.main{
+    width: 100%;
+}
+.title{
+    position: absolute;
+    top: 30%;
+    right: 50%;
+    left: 20%;
+    
+
+}
+.title h2{
+    color: #ffff;
+    font-weight: bold;
+    font-size: 60px;
+    text-align: left;
+}
+.sub-des{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.sub-des ul{
+    position: absolute;
+    padding: 0;
+    margin: 0;
+}
+.main ul li:hover .sub-des{
+    display: block;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .sub-des ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .sub-des ul li{
+    padding: 3px;
+    border-bottom: 1px #eee;
+    background: transparent;
+    transition: 0.3s ease;
+    text-align: left;
+    border-radius: 0px;
+}
+.hero{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.hero ul{
+    position: absolute;
+    padding: 0;
+    margin: 0;
+}
+.main ul li:hover .hero{
+    display: block;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .hero ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .hero ul li{
+    padding: 3px;
+    border-bottom: 1px #eee;
+    background: transparent;
+    transition: 0.3s ease;
+    text-align: left;
+    border-radius: 0px;
+}
+.hatdog{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.hatdog ul{
+    position: absolute;
+    margin: 0;
+    padding: 0;
+}
+.main ul li:hover .hatdog{
+    display: block;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .hatdog ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .hatdog ul li{
+    padding: 3px;
+    border-bottom: 1px #eee;
+    background: transparent;
+    transition: 0.3s ease;
+    text-align: left;
+    border-radius: 0px;
+}
+.blue{
+    position: relative;
+    top: 40%;
+    right: 40%;
+    left: 30%;
+}
+.blue h2{
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    font-size: 55px;
+}
+.nav.btn{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 70px;
+}
+.blue{
+    position: relative;
+    top: 30%;
+    right: 50%;
+    left: 10%;
+}
